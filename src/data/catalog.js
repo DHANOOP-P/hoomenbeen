@@ -14,7 +14,7 @@ export const brand = {
   tagline: 'Defined by style',
   eyebrow: 'Gents wear',
   email: 'studio@hoomenbeen.com',
-  city: 'Bengaluru, India',
+  city: 'Kannur, India',
   hours: 'Monday to Saturday, 11:00–19:00',
   visit: 'Atelier visits by appointment',
   socials: [

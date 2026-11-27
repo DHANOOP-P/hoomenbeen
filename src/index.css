@@ -193,6 +193,32 @@
   -webkit-mask-image: linear-gradient(to bottom, #000 0%, #000 36%, rgba(0, 0, 0, 0.5) 62%, transparent 100%);
   mask-image: linear-gradient(to bottom, #000 0%, #000 36%, rgba(0, 0, 0, 0.5) 62%, transparent 100%);
 }
+
+.hero-letter {
+  display: inline-block;
+  transform-origin: 50% 0;
+  will-change: transform, opacity;
+}
+
+.hero-pin {
+  --hero-offset: 6rem;
+  height: calc(100svh - var(--hero-offset) + 180vh);
+}
+
+.hero-stage {
+  position: sticky;
+  top: var(--hero-offset);
+  z-index: 1;
+  height: calc(100svh - var(--hero-offset));
+  overflow: hidden;
+  background: #eceae4;
+}
+
+@media (min-width: 768px) {
+  .hero-pin {
+    --hero-offset: 6.5rem;
+  }
+}
 }
 
 .reveal {
@@ -300,5 +326,15 @@
   .reveal {
     opacity: 1;
     transform: none;
+  }
+
+  .hero-pin {
+    height: auto;
+  }
+
+  .hero-stage {
+    position: relative;
+    top: auto;
+    height: calc(100svh - var(--hero-offset));
   }
 }
